@@ -1,0 +1,18 @@
+{
+  "name": "agent-reliability-monitor",
+  "version": "1.0.0",
+  "description": "Realtime agent HUD + filesystem guardrails + cost attribution per agent",
+  "main": "index.js",
+  "bin": {
+    "arm": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "figlet": "^1.7.0"
+  }
+}
